@@ -1,0 +1,94 @@
+.foot{
+    padding: 50px;
+    width: 100%;
+    margin-top: 30%;
+}
+
+.block{
+    width: 100%;
+    height: 55vh;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.ochi{
+    width: 50%;
+    height: 100%;
+    background-color: #004D43;
+    padding: 30px;
+    position: relative;
+    border-radius: 10px;
+}
+
+.ochi h1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 4.5vw;
+    color: #c7e264;
+}
+
+.date{
+    margin-left: 20px;
+    position: absolute;
+    bottom: 10%;
+    border: 1px solid #c7e264;
+    padding: 7px 20px;
+    border-radius: 20px;
+    color: #c7e264;
+    font-size: 1.1vw;
+    font-weight: 600;
+    opacity: .9;
+}
+
+.clutch, .bootcamp{
+    width: 25%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.844);
+    padding: 30px;
+    position: relative;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.clutch img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 12vh;
+}
+
+.clutch button, .bootcamp button{
+    padding: 8px 10px;
+    font-size: 1vw;
+    text-transform: uppercase;
+    color: white;
+    opacity: .8;
+    border: 1px solid white;
+    background-color: transparent;
+    border-radius: 40px;
+    cursor: pointer; 
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    position: absolute;
+    bottom: 10%;
+}
+
+.clutch button:hover, .bootcamp button:hover{
+    opacity: 1;
+    background-color: white;
+    color: black;
+    transition: all ease .5s;
+}
+
+.bootcamp img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 20vh;
+}

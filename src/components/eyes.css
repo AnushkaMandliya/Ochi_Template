@@ -1,0 +1,70 @@
+.diagram{
+    width: 100%;
+    height: 100vh;
+}
+
+.diagram .background{
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.background .picture{
+    width: 100%;
+    height: 100%;
+    
+}
+
+.picture img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.eyeball{
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 11vw;
+
+}
+
+.whiteEye{
+    width: 14vw;
+    height: 14vw;
+    background-color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+.blackEye{
+    width: 10vw;
+    border-radius: 50%;
+    height: 10vw;
+    background-color: black;
+    position: relative;
+
+}
+
+.blackEye .path{
+    width: 100%;
+    height: 30px;
+    position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%,-50%);
+}
+
+.path .pupil{
+    width: 2vw;
+    height: 2vw;
+    background-color: #fff;
+    border-radius: 50%;
+}

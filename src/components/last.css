@@ -1,0 +1,82 @@
+.lastpage{
+    width: 100%;
+    height: 100%;
+}
+
+.box{
+    width: 100%;
+    height: 100%;
+    
+    border-radius: 20px;
+    padding: 80px  50px 50px 50px;
+    display: flex;
+
+}
+
+.open{
+    width: 50%;
+    height: 100%;
+    position: relative;
+
+}
+
+.open svg{
+    position: absolute;
+    bottom: 0%;
+}
+
+.open h1{
+    font-size: 7vw;
+    text-transform: uppercase;
+    letter-spacing: -2px;
+    font-weight: 600;
+    line-height: 5.5vw;
+    font-family:"Calibri";
+}
+
+.presentation{
+    width: 50%;
+    height: 100%;
+}
+
+.presentation h1{
+    font-size: 7vw;
+    text-transform: uppercase;
+    letter-spacing: -4px;
+    font-weight: 600;
+    line-height: 5.5vw;
+    font-family:"Calibri";
+}
+
+.lst{
+   display: flex;
+   flex-direction: column;
+   margin-top: 3vw;
+
+   
+}
+.paragraph{
+    margin-bottom: 30px;
+}
+.paragraph span{
+    font-size: 1.7vw;
+}
+
+.paragraph .link{
+    margin-top: 15px;
+
+}
+
+.link h3{
+    color: rgba(0, 0, 0, 0.818);
+    font-size: 18px;
+    margin-bottom: 8px;
+    text-decoration: underline;
+    font-weight: 400;
+}
+
+.prt{
+    display: flex;
+    align-items: center;
+    gap: 60%;
+}

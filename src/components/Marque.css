@@ -1,0 +1,41 @@
+.marque{
+    width: 100%;
+    background-color: #004D43;
+    padding: 80px 0px 40px 0px;
+    border-start-end-radius: 30px;
+    border-start-start-radius: 30px;
+}
+
+.sentence{
+    border-top: 1px solid rgba(255, 255, 255, 0.368);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.368);
+    display: inline-flex;
+    white-space: nowrap;
+    align-items: center;
+    gap: 5vw;
+    animation-name: moving;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    transition: all ease 1s;
+    overflow: hidden;
+}
+.sentence h1{
+    font-size: 24vw;
+    line-height: 17vw;
+    text-transform: uppercase;
+    color: white;
+    margin-bottom: 15px;
+    letter-spacing: -1.2vw;
+}
+
+@keyframes moving {
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-100%);
+    }
+    
+}
+    

@@ -1,0 +1,153 @@
+.featured{
+    width: 100%;
+    padding: 80px 0px 50px 0px;
+    position: relative;
+}
+
+.featured .project{
+    width: 100%;
+    padding: 0px 50px;
+}
+
+.project h1{
+    font-size: 4.2vw;
+    letter-spacing: -1px;
+    font-weight: 400;
+}
+
+.featured .line{
+    border: 1px solid rgba(0, 0, 0, 0.222);
+    margin-top: 3vw;
+}
+
+.featured .desc{
+    padding: 0px 50px;
+}
+
+.desc .cards{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 70px;
+    gap: 30px;
+}
+
+.desc .card-container{
+    width: 50%;
+    height: 75vh; 
+    position: relative;
+}
+
+.card-container .card{
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 25px;
+ 
+}
+
+.card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-container .heading{
+    position: absolute;
+    letter-spacing: -2px;
+    left: 100%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 9;
+    font-size: 6vw;
+    text-transform: uppercase;
+    font-weight: 550;
+    color: #caf13d;
+
+}
+
+.card-container .heading-right{
+     position: absolute;
+    letter-spacing: -2px;
+    right: 100%;
+    top: 50%;
+    transform: translate(50%, -50%);
+    z-index: 9;
+    font-size: 6vw;
+    text-transform: uppercase;
+    font-weight: 550;
+    color: #caf13d;
+}
+
+.card-container .button{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+    margin-left: 30px;
+}
+
+.button button{
+    padding: 7px 12px;
+    font-size: 1vw;
+    opacity: .7;
+    text-transform: uppercase;
+    background-color: #fff;
+    border: 2px solid rgba(0, 0, 0, 0.526);
+    border-radius: 40px;
+    cursor: pointer;
+}
+
+button:active{
+    scale: .98;
+}
+button:hover{
+    color: white;
+    background-color: black;
+    opacity: 1;
+    transition: all ease-in-out .5s;
+}
+.card:hover{
+    scale: .94;
+    transition: all .5s ease
+}
+
+.card:hover img{
+    scale: 1.2;
+    transition: all .5s ease
+}
+
+.view{
+   position: absolute;
+   left: 40%;
+   bottom:-30%;
+}
+
+.view button{
+    padding: 20px 30px;
+    font-size: 1vw;
+    text-transform: uppercase;
+    color: white;
+    border: 1px solid black;
+    background-color: black;
+    border-radius: 40px;
+    cursor: pointer; 
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.view button .circle{
+    color: black;
+    width: 10px;
+    height: 10px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.view button:hover .circle{
+    scale: 3.7;
+    transition: all ease 0.6s;
+}
+ 
